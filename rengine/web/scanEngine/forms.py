@@ -2,7 +2,9 @@ from django import forms
 from django_ace import AceWidget
 from reNgine.validators import validate_short_name
 from scanEngine.models import *
+import os
 
+SLACK_WEBHOOK_URL = os.getenv("SLACK_WEBHOOK_URL")
 
 class AddEngineForm(forms.ModelForm):
     class Meta:
@@ -180,7 +182,7 @@ class NotificationForm(forms.ModelForm):
             attrs={
                 "class": "form-control h-100",
                 "id": "slack_hook_url",
-                "placeholder": "https://hooks.slack.com/services/T00000000/B00000000/XXXXXXXXXXXXXXXXXXXXXXXX",
+                "placeholder": "Enter Slack webhook URL",
             },
             render_value=True
         ))
@@ -199,7 +201,7 @@ class NotificationForm(forms.ModelForm):
             attrs={
                 "class": "form-control h-100",
                 "id": "lark_hook_url",
-                "placeholder": "https://open.larksuite.com/open-apis/bot/v2/hook/XXXXXXXXXXXXXXXXXXXXXXXX",
+                "placeholder": "Enter Lark webhook URL",
             },
             render_value=True
         ))
@@ -218,7 +220,7 @@ class NotificationForm(forms.ModelForm):
             attrs={
                 "class": "form-control h-100",
                 "id": "discord_hook_url",
-                "placeholder": "https://discord.com/api/webhooks/000000000000000000/XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+                "placeholder": "Enter Discord webhook URL",
             },
             render_value=True
         ))
