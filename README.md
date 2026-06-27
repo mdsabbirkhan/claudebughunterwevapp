@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Claude Security Platform (CSP)
 
 An all-in-one self-hosted Attack Surface Management, Reconnaissance Automation, AI Vulnerability Analysis, and Bug Bounty Operations platform.
@@ -175,3 +176,7 @@ docker compose restart
 ## License
 
 This project is intended for authorized security testing, asset management, and defensive security operations. Always obtain permission before scanning or testing third-party systems.
+=======
+# claudebughunterwevapp
+If your goal is to use an AI to perform a full source-code security review of reNgine and reconFTW, here's a reusable prompt you can give to Claude Code, ChatGPT, Gemini, or another coding agent.
+>>>>>>> dbb54f1469d56e848f73726e300a002806ed3728
