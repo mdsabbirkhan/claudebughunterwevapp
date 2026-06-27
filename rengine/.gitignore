@@ -10,7 +10,10 @@ local_settings.py
 db.sqlite3
 db.sqlite3-journal
 media
-
+.venv/
+__pycache__/
+*.pyc
+.env
 ### Django.Python Stack ###
 # Byte-compiled / optimized / DLL files
 *.py[cod]

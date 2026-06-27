@@ -1,3 +1,4 @@
+# pyrefly: ignore [missing-import]
 import environ
 
 env = environ.FileAwareEnv()
